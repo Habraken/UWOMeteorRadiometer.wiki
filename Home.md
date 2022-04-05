@@ -1,6 +1,4 @@
-Welcome to the UWOMeteorRadiometer wiki!
-
-# Notes
+# Welcome to the UWOMeteorRadiometer wiki!
 
 These are my notes about the Meteor Radiometer. The first goal was to recreate what was done before: A raspberrypi 4 + WaveAhare high resolution AD and DA converter board + the amplifier based on BPW34 pin diode and LMC6464 quad opamp as described in this paper: 2018_WGN_Radiometer-final.pdf.
 
@@ -46,6 +44,8 @@ https://www.analog.com/media/en/technical-documentation/data-sheets/REF43.pdf
 
 !RadiometerTestSetup.png<img width="475" alt="image" src="https://user-images.githubusercontent.com/5185118/159028950-c0f64f46-6936-40a8-95d9-bb533a2931c7.png">
 
+---
+
 ## The Amplifier
 
 The amplifiers are setup as a high-sensitivty current to voltage converter.
@@ -70,6 +70,8 @@ The LMC6464 has 4 opamps. In this design 3 of the 4 opamps are setup as high ses
 - instead of using 1/4 of the LMC6464 as a summing amplfier it should also be possible to do the summing of 3 or possibly 4 channels in the software. 
   This should avid the risk of driving the otput of this summing amplifier to the rail voltage and allow for a larger dynamic range of the whole system       withhout sacreficing the single 5V supply setup.
 
+---
+
 ## The Light Sensor
 
 The current source for the intended purpose here is the 3 BPW34 diodes wired in a paralell. The diodes can be used in two ways: PV (Photo Voltaic?) and PC (Photo Conductive?) mode. In this design the diodes are used in the PC mode, meaning that the cathodes will be connceted to the inverting pin of the opamp.
@@ -82,7 +84,7 @@ The BPW34 DS shows a lower limit of ~0.8uA @ 10lx, while a full moon with a clea
 - add more diodes (The FDS1010 suugested else where has an active area of 10mmx10mm, while the BPW34 has an active area of 2.62mmx2.65mm. Even with 9 diodes the total area is still 40% less then of the FDS1010.) [I think it is a good idea to stick to individual (smaller) areas as cosmic rays will only pass through one diode and do not affect the whole device.]
 - add a tempature sensor and (sofware) compensatation of the temperature dependecie of the BPW34.
 
-
+---
 
 ## The Analog to Digital Converter
 
