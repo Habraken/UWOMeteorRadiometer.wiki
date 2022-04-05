@@ -6,7 +6,7 @@ ADC in differential mode, PGA = 2, Buffer = Enabled, Differential inputs shorted
 <img width="409" alt="afbeelding" src="https://user-images.githubusercontent.com/5185118/161834179-5cc218a1-e9f6-490b-88eb-5d937ff9f1c9.png">
 
 
-# Wifi ON[^1]
+# Wifi ON
 
 |     | 5 SPS    | 50 SPS   | 500 SPS   | 1000 SPS     | 2000 SPS
 | --- | ---      | ---      | ---       | ---          | --- 
@@ -16,7 +16,7 @@ CH[2] |   37 (2) |   36 (3) |   33  (9) |  215 (5059)  | 2091 (16000)
 CH[3] |   67 (2) |   65 (3) |   63  (6) |   54 (2071)  | 35   (9)
 
 
-# Wifi OFF[^1]
+# Wifi OFF
 
 |     | 5 SPS    | 50 SPS   | 500 SPS   | 1000 SPS     | 2000 SPS
 | --- | ---      | ---      | ---       | ---          | --- 
@@ -25,7 +25,7 @@ CH[1] |    8 (1) |   32 (1) |   34  (6) | 3300 (38800) |  -30 (66)
 CH[2] |   18 (1) |   43 (1) |   45  (6) |  877 (24000) |  -23 (112)
 CH[3] |   47 (1) |   68 (1) |   68  (5) |   46 (8)     |   11 (127)
 
-[^1]:Values = counts, (standard deviation = counts)
+[^1]: Values = counts, (standard deviation = counts)
 
 ## Conclusion
 
