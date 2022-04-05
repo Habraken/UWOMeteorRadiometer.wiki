@@ -3,9 +3,7 @@ ADC in differential mode, PGA = 2, Buffer = Enabled, Differential inputs shorted
 
 <img width="535" alt="afbeelding" src="https://user-images.githubusercontent.com/5185118/161829151-d803a947-a2fb-4bc9-88cb-e219e0e64b42.png">
 
-
-
-<img width="469" alt="afbeelding" src="https://user-images.githubusercontent.com/5185118/161833941-fff12f1d-3469-4ac1-9004-ac95c26c8806.png">
+<img width="409" alt="afbeelding" src="https://user-images.githubusercontent.com/5185118/161834179-5cc218a1-e9f6-490b-88eb-5d937ff9f1c9.png">
 
 
 # Wifi ON
