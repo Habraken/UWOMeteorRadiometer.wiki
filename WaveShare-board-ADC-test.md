@@ -25,7 +25,7 @@ CH[1] |    8 (1) |   32 (1) |   34  (6) | 3300 (38800) |  -30 (66)
 CH[2] |   18 (1) |   43 (1) |   45  (6) |  877 (24000) |  -23 (112)
 CH[3] |   47 (1) |   68 (1) |   68  (5) |   46 (8)     |   11 (127)
 
-[1]Values = counts, (standard deviation = counts)
+[^1]:Values = counts, (standard deviation = counts)
 
 ## Conclusion
 
