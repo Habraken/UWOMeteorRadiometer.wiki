@@ -6,8 +6,8 @@ ADC in differential mode, PGA = 2, Buffer = Enabled, Differential inputs shorted
 
 # Wifi ON
 
-      | 5 SPS  | 50 SPS | 500 SPS | 1000 SPS | 2000 SPS
-- | -
+|     | 5 SPS  | 50 SPS | 500 SPS | 1000 SPS | 2000 SPS
+| --- | ---    | ---    | ---     | ---      | --- 
 CH[0] | -404 2 | -404 7 | -349 39 | -395 91  | -436 130
 
 
