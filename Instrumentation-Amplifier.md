@@ -41,4 +41,10 @@ Readings in volt.
 
 # First Impressions
 
-It appears that this version of the amplifier shows less drift and a very good common mode rejection. The sensitivity should be very similar as the original (2018) version. It is a bit more complicated and requires a dual power supply. All filtering is currently done by the buildin programmable filter of the ADC. Additional external filtering is required when sampling at the target rate.  
+It appears that this version of the amplifier shows less drift and a very good common mode rejection. The sensitivity should be very similar as the original (2018) version. It is a bit more complicated and requires a dual power supply. All filtering is currently done by the buildin programmable filter of the ADC. Additional external filtering is required when sampling at the target rate.
+
+### Sampling @ 3750 SPS
+
+<img width="322" alt="afbeelding" src="https://user-images.githubusercontent.com/5185118/162074766-0f5182c6-1c4d-4b8b-b3fa-d554ab250101.png">
+
+At this rate the noise is about 5mV RMS. This could probably be significantly improved with a proper pcb, some increased distance from the raspberry pi and shutting down of the raspberry pi radios.
