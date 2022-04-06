@@ -7,6 +7,8 @@ The input stage is build around 2 opamp's of the LMC6464, while the output stage
 
 2nd channel, Voltage reference and ADC not shown.
 
+(Source: "Design with Operational Amplifiers and Analog Intergated Circuits" by Sergio Franco)
+
 ---
 
 <img width="515" alt="afbeelding" src="https://user-images.githubusercontent.com/5185118/162063820-8ac0e932-6f80-43d4-8fb1-6c3cc7605398.png">
