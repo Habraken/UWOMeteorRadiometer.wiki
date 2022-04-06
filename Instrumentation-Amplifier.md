@@ -1,7 +1,7 @@
 # Description
 
 A two channel Instrumentation Amplifier around the LMC6464 and 2x INA134 with the REF43 2.5V voltage reference. The output of each channel is fed into a differential input channel of the ADC, with the negative input connected to the 2.5V voltage reference. This amplifier implementation requires a +5V and a -5V rail.
-The input stage is build around 2 opamp's of the LMC6464, while the output stage is INA134.
+The input stage is build around 2 opamp's of the LMC6464, while the output stage is INA134. No filtering of the signal is applied.
 
 <img width="821" alt="afbeelding" src="https://user-images.githubusercontent.com/5185118/162071329-275bfb64-febb-4f27-a1e4-83492bc16837.png">
 
@@ -38,3 +38,7 @@ Readings in counts.
 <img width="331" alt="afbeelding" src="https://user-images.githubusercontent.com/5185118/162069567-dc573254-74c7-4809-b175-45013e528d00.png">
 
 Readings in volt.
+
+# First Impressions
+
+It appears that this version of the amplifier shows less drift and a very good common mode rejection. The sensitivity should be very similar as the original (2018) version. It is a bit more complicated and requires a dual power supply. All filtering is currently done by the buildin programmable filter of the ADC. Additional external filtering is required when sampling at the target rate.  
