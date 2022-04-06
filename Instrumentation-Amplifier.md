@@ -19,7 +19,8 @@ It's getting crowded...
 ---
 
 # First test results
-50 SPS (to make use of the ADC build in filter to reduce 50Hz interference.) Wifi is on
+50 SPS (to make use of the ADC build in filter to reduce 50Hz interference.) Wifi is on.
+Each amplifier channel is connected to three BPW34's. The output of one channel is connected to CH[1] of the ADC, while the other channel is connected to CH[3]. CH[0] and CH[2] are shorted.
 
 # Led = off
 
