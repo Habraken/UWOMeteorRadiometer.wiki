@@ -14,8 +14,16 @@ It's getting crowded...
 
 Readings in counts.
 
+<img width="338" alt="afbeelding" src="https://user-images.githubusercontent.com/5185118/162069050-6e9c4949-86fc-4acc-a48c-f16310cad264.png">
+
+Readings in volt.
+
 # Led = on
 
 <img width="296" alt="afbeelding" src="https://user-images.githubusercontent.com/5185118/162061195-640af5ff-5f35-46b2-b1f0-ab5a88dcd252.png">
 
 Readings in counts.
+
+<img width="331" alt="afbeelding" src="https://user-images.githubusercontent.com/5185118/162069567-dc573254-74c7-4809-b175-45013e528d00.png">
+
+Readings in volt.
