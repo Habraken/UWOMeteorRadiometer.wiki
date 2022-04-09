@@ -31,8 +31,7 @@ CH[3] |   47 (1) |   68 (1) |   68  (5) |   46 (8)     |   11 (127)
 
 # Datasheet
 
-<img width="858" alt="afbeelding" src="https://user-images.githubusercontent.com/5185118/162563533-a5a32e32-d971-4e66-a189-d5dffcd9b4e0.png">
-
+<img width="872" alt="afbeelding" src="https://user-images.githubusercontent.com/5185118/162563916-7e263f15-1110-4418-aa7b-bd906423a3d7.png">
 
 ## Conclusion
 
