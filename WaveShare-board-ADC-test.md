@@ -29,6 +29,11 @@ CH[3] |   47 (1) |   68 (1) |   68  (5) |   46 (8)     |   11 (127)
 
 [^1]: Values = counts, (standard deviation = counts)
 
+# Datasheet
+
+<img width="858" alt="afbeelding" src="https://user-images.githubusercontent.com/5185118/162563533-a5a32e32-d971-4e66-a189-d5dffcd9b4e0.png">
+
+
 ## Conclusion
 
 **From this test it could be concluded that for any sample rate > 500 SPS things may get very very difficult.**
