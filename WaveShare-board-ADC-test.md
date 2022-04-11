@@ -40,4 +40,13 @@ CH[3] |   47 (1) |   68 (1) |   68  (5) |   46 (8)     |   11 (127)
 
 # Conclusion
 
-**From this test it could be concluded that for any sample rate > 500 SPS things may get very very difficult.**
+--From this test it could be concluded that for any sample rate > 500 SPS things may get very very difficult.--
+
+The previous conclusion was not correct. What showed up as noise was faulty data on the SPI bus. The SPI clock in my modified demo program was set to 20 kHz. I think at higher SPS rates this is not fast enough to clock out all of the data on time.
+
+After I have increased the SPI clock to 200 KHz I observed far better noise values, with shorted input pins. See below:
+
+<img width="333" alt="afbeelding" src="https://user-images.githubusercontent.com/5185118/162778750-4a7e5cde-1371-4acb-9862-89dd500abcc1.png">
+
+This session was recorded with an SPI clock of 200 KHz and 2000 SPS, WiFi = Off.
+I do believe that although I set the sample rate to 2000 SPS, I think we never actually achieve this with python code.
