@@ -40,7 +40,7 @@ CH[3] |   47 (1) |   68 (1) |   68  (5) |   46 (8)     |   11 (127)
 
 # Conclusion
 
---From this test it could be concluded that for any sample rate > 500 SPS things may get very very difficult.--
+~~From this test it could be concluded that for any sample rate > 500 SPS things may get very very difficult.~~
 
 The previous conclusion was not correct. What showed up as noise was faulty data on the SPI bus. The SPI clock in my modified demo program was set to 20 kHz. I think at higher SPS rates this is not fast enough to clock out all of the data on time.
 
