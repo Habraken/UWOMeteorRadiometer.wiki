@@ -1,3 +1,5 @@
+This information originated from here: https://www.jeffgeerling.com/blogs/jeff-geerling/controlling-pwr-act-leds-raspberry-pi
+
 Add these lines to the /boot/config.txt
 
 # disable ACT and PWR LEDs
