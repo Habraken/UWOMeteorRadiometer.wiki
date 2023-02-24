@@ -6,7 +6,9 @@ Had some issues with pip3, crashing the ```python3_radiometer_installation.sh```
 
 ```
 sudo apt purge python python3 python-pip python3-pip
+
 sudo apt autoremove
+
 sudo apt install python python3 python-pip python3-pip
 ```
 
