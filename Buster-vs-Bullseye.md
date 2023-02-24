@@ -2,10 +2,16 @@
 
 On Buster with python3.7.3: ads1256.cpython-37m-arm-linux-gnueabihf.so
 
-Had some issues with pip3
+Had some issues with pip3, crashing the ```python3_radiometer_installation.sh```script.  Fixed by re-installing the complete python package:
+
+```
+sudo apt purge python python3 python-pip python3-pip
+sudo apt autoremove
+sudo apt install python python3 python-pip python3-pip
+```
 
 
-Still had an error:
+Still had an error while running ```sudo python3 RadiometerRun.py```:
 ```
 Traceback (most recent call last):
   File "RadiometerRun.py", line 20, in <module>
