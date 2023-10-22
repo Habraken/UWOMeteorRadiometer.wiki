@@ -60,3 +60,7 @@ Traceback (most recent call last):
 SystemError: stop() method: bad call flags
 >>> 
 ```
+
+# Bookworm
+
+A similar error message as with Bullseye
