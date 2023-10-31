@@ -4,4 +4,6 @@
 
 The sampling frequency is about 2118 Hz, as measured with a Saleae, Logic 8.
 
+The UWOMeteorRadiometer software utilizes the BCM2835 library to enable SPI communications with ADS1256 ADC.
+
 During data capture the arm_freq will be 1500 MHz and the core_freq will be 500 MHz on a Raspberry Pi4 if no overclock or boosting was applied. The default bcm2835 SPI clock divider is 1024. Therefore the SPI clock will be 500 KHz. 
